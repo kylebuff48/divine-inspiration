@@ -1,0 +1,1 @@
+<content_of_001_init.sql>

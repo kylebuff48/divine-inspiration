@@ -1,0 +1,1 @@
+<content_of_admin_approve.js>

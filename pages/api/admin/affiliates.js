@@ -1,0 +1,1 @@
+<content_of_admin_affiliates.js>

@@ -1,2 +1,1 @@
-# divine-inspiration
-super socialmedia saler podcast platfom 
+<content_of_README.md>
